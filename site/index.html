@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pão de Mel – Padaria Artesanal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo"><div class="wrap">
+  <a class="logo" href="#"><img src="img/logo.png" alt="">PÃO DE MEL</a>
+  <nav><a href="#produtos">Cardápio</a><a href="#cestas">Encomendas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+  <div class="acoes"><span>🔍</span><a href="login.html" title="Entrar">👤</a></div>
+</div></header>
+
+<section class="hero"><div class="wrap"><div class="txt">
+  <small>Padaria artesanal</small>
+  <h1>Pães fresquinhos todos os dias</h1>
+  <a class="btn" href="#vitrine">Ver cardápio</a>
+  <a class="btn claro" href="#cestas">Fazer encomenda</a>
+</div></div></section>
+
+<div class="faixa"><div class="wrap"><span>🧺 Cestas</span><span>🏪 A Padaria</span><span>🚚 Entrega</span><span>🎧 Atendimento</span></div></div>
+
+<section id="produtos"><div class="wrap">
+  <div class="cab"><div><small>Nossos Produtos</small><h2>Uma explosão de sabores</h2></div><a href="#vitrine">Ver todos os produtos →</a></div>
+  <div class="cats">
+    <article class="cat"><img src="img/paes.jpg" alt="Pães"><h3>Pães</h3><p>Artesanais, assados todos os dias.</p><a href="#vitrine">Ver produtos →</a></article>
+    <article class="cat"><img src="img/salgados.jpg" alt="Salgados"><h3>Salgados</h3><p>Quentinhos, direto do forno.</p><a href="#vitrine">Ver produtos →</a></article>
+    <article class="cat"><img src="img/doces.jpg" alt="Doces"><h3>Doces</h3><p>Bolos e doces para adoçar o dia.</p><a href="#vitrine">Ver produtos →</a></article>
+  </div>
+</div></section>
+
+<section id="vitrine"><div class="wrap">
+  <div class="cab"><div><small>Cardápio</small><h2>Nossos queridinhos</h2></div></div>
+  <div class="tabs">
+    <button class="on" data-f="todos">Todos</button>
+    <button data-f="pães">Pães</button>
+    <button data-f="salgados">Salgados</button>
+    <button data-f="doces">Doces</button>
+  </div>
+  <div class="grid">
+    <article class="prod" data-cat="pães"><div class="foto"><img src="img/croissant.jpg" alt="Croissant folhado"><span class="tag">Mais vendido</span></div><div class="info"><h3>Croissant folhado</h3><p>Massa leve e crocante, feito com manteiga.</p><div class="base"><span class="preco">R$ 6,50</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="pães"><div class="foto"><img src="img/rustico.jpg" alt="Pão rústico"></div><div class="info"><h3>Pão rústico</h3><p>Fermentação lenta, casca crocante e miolo macio.</p><div class="base"><span class="preco">R$ 14,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="pães"><div class="foto"><img src="img/multigraos.jpg" alt="Pão multigrãos"><span class="tag">Novo</span></div><div class="info"><h3>Pão multigrãos</h3><p>Rico em sementes, perfeito para o café da manhã.</p><div class="base"><span class="preco">R$ 16,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="pães"><div class="foto"><img src="img/cafe.jpg" alt="Pão de mel da casa"></div><div class="info"><h3>Pão de mel da casa</h3><p>Fresquinho, para acompanhar o seu café.</p><div class="base"><span class="preco">R$ 5,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="salgados"><div class="foto"><img src="img/coxinha.jpg" alt="Coxinha de frango"><span class="tag">Mais vendido</span></div><div class="info"><h3>Coxinha de frango</h3><p>Massa dourada e recheio cremoso.</p><div class="base"><span class="preco">R$ 7,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="salgados"><div class="foto"><img src="img/folhado.jpg" alt="Folhados e assados"></div><div class="info"><h3>Folhados e assados</h3><p>Salgados assados quentinhos na hora.</p><div class="base"><span class="preco">R$ 8,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="salgados"><div class="foto"><img src="img/salgados.jpg" alt="Salgados variados"></div><div class="info"><h3>Salgados variados</h3><p>Mix de salgados para festas e lanches.</p><div class="base"><span class="preco">R$ 45,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="doces"><div class="foto"><img src="img/bolo.jpg" alt="Bolo de chocolate"><span class="tag">Favorito</span></div><div class="info"><h3>Bolo de chocolate</h3><p>Cobertura de chocolate granulado, fatia generosa.</p><div class="base"><span class="preco">R$ 12,00</span><button class="btn">Pedir</button></div></div></article>
+    <article class="prod" data-cat="doces"><div class="foto"><img src="img/doces.jpg" alt="Doces da casa"></div><div class="info"><h3>Doces da casa</h3><p>Sobremesas artesanais feitas todo dia.</p><div class="base"><span class="preco">R$ 9,00</span><button class="btn">Pedir</button></div></div></article>
+  </div>
+</div></section>
+
+<section class="sobre" id="sobre"><div class="wrap">
+  <div class="t">
+    <small>Sobre nós</small>
+    <h2>Feito com carinho, assado com paixão</h2>
+    <p>A Pão de Mel nasceu do amor por pão fresquinho e café quentinho. Todos os dias, nossos padeiros preparam massas de fermentação lenta, com ingredientes selecionados.</p>
+    <p>Venha conhecer e sentir o cheirinho de padaria de verdade.</p>
+    <a class="btn" href="#contato">Fale com a gente</a>
+  </div>
+</div></section>
+
+<section class="dest"><div class="wrap">
+  <div><b>🥖 Todo dia</b><span>Pães assados na hora</span></div>
+  <div><b>🌾 Artesanal</b><span>Ingredientes selecionados</span></div>
+  <div><b>🚚 Entrega</b><span>Direto na sua casa</span></div>
+  <div><b>☕ Café</b><span>Para ficar e saborear</span></div>
+</div></section>
+
+<section class="cestas" id="cestas"><div class="wrap"><div class="box">
+  <img src="img/hero.jpg" alt="Cesta de pães">
+  <div class="t">
+    <small>Encomendas</small>
+    <h2>Cestas de café da manhã</h2>
+    <ul>
+      <li>Pães artesanais variados</li>
+      <li>Croissants e folhados</li>
+      <li>Bolos e doces da casa</li>
+      <li>Embalagem para presente</li>
+    </ul>
+    <a class="btn" href="https://wa.me/5584999999999" target="_blank">Encomendar pelo WhatsApp</a>
+  </div>
+</div></div></section>
+
+<section><div class="wrap">
+  <div class="cab"><div><small>Clientes</small><h2>O que dizem sobre nós</h2></div></div>
+  <div class="deps">
+    <div class="dep"><div class="est">★★★★★</div><p>O croissant mais gostoso da cidade! Sempre fresquinho e o atendimento é ótimo.</p><b>— Maria S.</b></div>
+    <div class="dep"><div class="est">★★★★★</div><p>Encomendei uma cesta de café da manhã e foi um sucesso. Tudo muito saboroso.</p><b>— João P.</b></div>
+    <div class="dep"><div class="est">★★★★★</div><p>Pão rústico perfeito e o bolo de chocolate é uma delícia. Recomendo!</p><b>— Ana L.</b></div>
+  </div>
+</div></section>
+
+<section class="local"><div class="wrap">
+  <img src="img/loja.jpg" alt="Fachada da padaria">
+  <div class="t">
+    <small>📍 Localização</small>
+    <h2>Da nossa padaria</h2>
+    <p><b>Rua: Avenida Prudente de Morais<br>Natal/RN</b></p>
+    <div class="horarios">
+      <div><span>Segunda a sexta</span><b>6h às 20h</b></div>
+      <div><span>Sábado</span><b>6h às 19h</b></div>
+      <div><span>Domingo</span><b>6h às 13h</b></div>
+    </div>
+    <a class="btn" href="#contato">Saiba mais</a>
+  </div>
+</div></section>
+
+<footer id="contato"><div class="wrap">
+  <div><h4>🍞 PÃO DE MEL</h4><p>Padaria artesanal<br>Natal/RN</p></div>
+  <div><h4>Sobre nós</h4><p>Pães fresquinhos todos os dias,<br>feitos com carinho.</p></div>
+  <div><h4>Contato</h4><p>(84) 99999-9999</p><div class="redes"><span>✉</span><span>📷</span><span>in</span></div></div>
+</div><p class="copy">© 2026 Pão de Mel – Padaria Artesanal</p></footer>
+
+<a class="zap" href="https://wa.me/5584999999999" target="_blank" title="WhatsApp">💬</a>
+
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.onclick = function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    document.querySelectorAll('.prod').forEach(function(p){
+      p.classList.toggle('oculto', b.dataset.f !== 'todos' && p.dataset.cat !== b.dataset.f);
+    });
+  };
+});
+</script>
+</body>
+</html>
