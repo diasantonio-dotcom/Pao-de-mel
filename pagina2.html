@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Criar Conta | Pão de Mel</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body class="cadastro-pg">
+
+    <main class="cadastro-container">
+
+        <!-- LADO VISUAL -->
+        <section class="cadastro-banner">
+
+            <img src="img/logo.png" alt="Logo Pão de Mel">
+
+            <div class="cadastro-banner-text">
+                <span>PADARIA ARTESANAL</span>
+
+                <h2>Faça parte da nossa família!</h2>
+
+                <p>
+                    Crie sua conta e fique por dentro das nossas
+                    novidades, produtos e ofertas especiais.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <section class="cadastro-form">
+
+            <a href="index.html" class="cadastro-voltar">
+                ← Voltar ao início
+            </a>
+
+            <div class="cadastro-heading">
+                <span>É UM PRAZER TER VOCÊ AQUI!</span>
+
+                <h1>Criar sua conta</h1>
+
+                <p>Preencha seus dados para começar.</p>
+            </div>
+
+            <form id="formCadastro">
+
+                <div class="cadastro-campo">
+                    <label for="nome">Nome completo</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Digite seu nome completo"
+                        autocomplete="name"
+                        required
+                        minlength="3"
+                    >
+                </div>
+
+                <div class="cadastro-campo">
+                    <label for="email">E-mail</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="seuemail@gmail.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="cadastro-campo">
+                    <label for="telefone">Telefone</label>
+
+                    <input
+                        type="tel"
+                        id="telefone"
+                        placeholder="(84) 99999-9999"
+                        autocomplete="tel"
+                        required
+                    >
+                </div>
+
+                <div class="cadastro-campo">
+                    <label for="senha">Senha</label>
+
+                    <div class="cadastro-senha">
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Crie uma senha"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                        <button type="button" id="mostrarSenha">
+                            Mostrar
+                        </button>
+                    </div>
+
+                    <small>Utilize pelo menos 8 caracteres.</small>
+                </div>
+
+                <div class="cadastro-campo">
+                    <label for="confirmarSenha">Confirmar senha</label>
+
+                    <input
+                        type="password"
+                        id="confirmarSenha"
+                        placeholder="Digite sua senha novamente"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <label class="cadastro-termos">
+                    <input type="checkbox" id="termos" required>
+
+                    <span>
+                        Li e aceito os termos de uso e a política de privacidade.
+                    </span>
+                </label>
+
+                <button type="submit" class="cadastro-btn">
+                    Criar minha conta
+                    <span>→</span>
+                </button>
+
+            </form>
+
+            <div class="cadastro-separador">
+                <span>JÁ POSSUI UMA CONTA?</span>
+            </div>
+
+            <a href="login.html" class="cadastro-login">
+                Entrar na minha conta
+            </a>
+
+            <p class="cadastro-rodape">
+                © 2026 Pão de Mel — Feito com carinho.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script>
+        const senha = document.getElementById("senha");
+        const confirmarSenha = document.getElementById("confirmarSenha");
+        const mostrarSenha = document.getElementById("mostrarSenha");
+
+        mostrarSenha.addEventListener("click", () => {
+            const mostrar = senha.type === "password";
+
+            senha.type = mostrar ? "text" : "password";
+            confirmarSenha.type = mostrar ? "text" : "password";
+
+            mostrarSenha.textContent = mostrar ? "Ocultar" : "Mostrar";
+        });
+
+        document.getElementById("formCadastro").addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            if (senha.value !== confirmarSenha.value) {
+                alert("As senhas não são iguais!");
+                confirmarSenha.focus();
+                return;
+            }
+
+            alert("Cadastro validado! Agora precisamos conectar o formulário ao banco de dados.");
+        });
+    </script>
+
+</body>
+</html>
