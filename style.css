@@ -1,10 +1,5 @@
 
-/* ==========================================
-   PÃO DE MEL - PADARIA ARTESANAL
-   CSS COMPLETO E RESPONSIVO
-========================================== */
-
-/* CORES */
+/*  Parte das cores */
 :root {
     --cinza: #d9d9d9;
     --marrom: #3d240f;
@@ -12,7 +7,7 @@
     --texto: #1f1a16;
 }
 
-/* CONFIGURAÇÕES GERAIS */
+/* Configurações */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -51,9 +46,9 @@ section {
     padding: 56px 0;
 }
 
-/* ==========================================
-   CABEÇALHO
-========================================== */
+/*
+   Parte do Cabeçalho
+*/
 
 .topo {
     position: sticky;
@@ -70,7 +65,7 @@ section {
     height: 66px;
 }
 
-/* LOGO */
+/* Logo */
 .logo {
     display: flex;
     align-items: center;
@@ -109,7 +104,7 @@ section {
     color: var(--marrom);
 }
 
-/* AÇÕES */
+/* Ações */
 .acoes {
     display: flex;
     gap: 18px;
@@ -117,9 +112,9 @@ section {
     align-items: center;
 }
 
-/* ==========================================
+/* 
    BANNER PRINCIPAL
-========================================== */
+ */
 
 .hero {
     min-height: 440px;
@@ -183,9 +178,9 @@ section {
     color: #fff;
 }
 
-/* ==========================================
+/* 
    FAIXA DE DESTAQUES
-========================================== */
+ */
 
 .faixa {
     background: var(--cinza);
@@ -204,9 +199,9 @@ section {
     font-size: 1.1rem;
 }
 
-/* ==========================================
+/* 
    TÍTULOS DAS SEÇÕES
-========================================== */
+ */
 
 .cab {
     display: flex;
@@ -238,9 +233,9 @@ section {
     text-decoration: underline;
 }
 
-/* ==========================================
+/* 
    CATEGORIAS
-========================================== */
+ */
 
 .cats {
     display: grid;
@@ -284,9 +279,9 @@ section {
     font-weight: bold;
 }
 
-/* ==========================================
+/* 
    FILTROS DO CARDÁPIO
-========================================== */
+ */
 
 .tabs {
     display: flex;
@@ -313,9 +308,9 @@ section {
     color: #fff;
 }
 
-/* ==========================================
+/* 
    PRODUTOS
-========================================== */
+ */
 
 .grid {
     display: grid;
@@ -406,9 +401,9 @@ section {
     font-size: .8rem;
 }
 
-/* ==========================================
+/* 
    SOBRE NÓS
-========================================== */
+ */
 
 .sobre .wrap {
     max-width: 820px;
@@ -430,9 +425,9 @@ section {
     margin-bottom: 12px;
 }
 
-/* ==========================================
+/* 
    DIFERENCIAIS
-========================================== */
+ */
 
 .dest {
     background: var(--marrom);
@@ -457,9 +452,9 @@ section {
     font-size: .9rem;
 }
 
-/* ==========================================
+/* 
    CESTAS
-========================================== */
+ */
 
 .cestas .box {
     display: flex;
@@ -500,9 +495,9 @@ section {
     margin-bottom: 4px;
 }
 
-/* ==========================================
+/* 
    DEPOIMENTOS
-========================================== */
+ */
 
 .deps {
     display: grid;
@@ -531,9 +526,9 @@ section {
     font-size: .9rem;
 }
 
-/* ==========================================
+/* 
    LOCALIZAÇÃO
-========================================== */
+ */
 
 .local .wrap {
     display: flex;
@@ -581,9 +576,9 @@ section {
     padding: 3px 0;
 }
 
-/* ==========================================
+/* 
    RODAPÉ
-========================================== */
+ */
 
 footer {
     background: var(--marrom);
@@ -620,9 +615,9 @@ footer p {
     margin-top: 28px;
 }
 
-/* ==========================================
+/* 
    BOTÃO WHATSAPP
-========================================== */
+ */
 
 .zap {
     position: fixed;
@@ -641,9 +636,9 @@ footer p {
     box-shadow: 0 4px 14px rgba(0,0,0,.35);
 }
 
-/* ==========================================
+/* 
    LOGIN
-========================================== */
+ */
 
 .login-pg {
     background: #0a0a0a;
@@ -982,9 +977,9 @@ footer p {
     
 }
 
-/* =================================
+/* 
    LOGIN - PÃO DE MEL
-================================= */
+ */
 
 .login-pg {
     min-height: 100vh;
