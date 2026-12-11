@@ -104,28 +104,6 @@
 
     </main>
 
-    <script>
-        const senha = document.getElementById("senha");
-        const mostrarSenha = document.getElementById("mostrarSenha");
-
-        mostrarSenha.addEventListener("click", () => {
-            const estaOculta = senha.type === "password";
-
-            senha.type = estaOculta ? "text" : "password";
-            mostrarSenha.textContent = estaOculta ? "Ocultar" : "Mostrar";
-            mostrarSenha.setAttribute(
-                "aria-label",
-                estaOculta ? "Ocultar senha" : "Mostrar senha"
-            );
-        });
-
-        document.getElementById("formLogin").addEventListener("submit", (event) => {
-            event.preventDefault();
-
-            alert("Interface pronta! Para entrar de verdade, ainda precisamos conectar o sistema de autenticação.");
-        });
-    </script>
-
 </body>
 </html>
 
