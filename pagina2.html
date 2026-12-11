@@ -151,32 +151,5 @@
 
     </main>
 
-    <script>
-        const senha = document.getElementById("senha");
-        const confirmarSenha = document.getElementById("confirmarSenha");
-        const mostrarSenha = document.getElementById("mostrarSenha");
-
-        mostrarSenha.addEventListener("click", () => {
-            const mostrar = senha.type === "password";
-
-            senha.type = mostrar ? "text" : "password";
-            confirmarSenha.type = mostrar ? "text" : "password";
-
-            mostrarSenha.textContent = mostrar ? "Ocultar" : "Mostrar";
-        });
-
-        document.getElementById("formCadastro").addEventListener("submit", (event) => {
-            event.preventDefault();
-
-            if (senha.value !== confirmarSenha.value) {
-                alert("As senhas não são iguais!");
-                confirmarSenha.focus();
-                return;
-            }
-
-            alert("Cadastro validado! Agora precisamos conectar o formulário ao banco de dados.");
-        });
-    </script>
-
 </body>
 </html>
